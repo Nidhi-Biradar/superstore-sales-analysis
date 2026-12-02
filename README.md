@@ -1,6 +1,6 @@
 Superstore Sales Analysis Dashboard
 
-About the Project
+About the Project: 
 This project analyses a Superstore sales dataset containing 9,800 records to identify sales trends and business insights.
 
 Tools Used
