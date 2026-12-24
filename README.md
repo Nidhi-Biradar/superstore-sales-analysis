@@ -1,12 +1,12 @@
-Superstore Sales Analysis Dashboard
+**Superstore Sales Analysis Dashboard**
 
 About the Project: 
 This project analyses a Superstore sales dataset containing 9,800 records to identify sales trends and business insights.
 
-Tools Used
+**Tools Used**
 - Google Sheets
 
-Analysis Performed
+**Analysis Performed**
 - Sales by Year
 - Sales by Category
 - Sales by Region
@@ -15,17 +15,17 @@ Analysis Performed
 - Sales by Shipping Mode
 - Top 10 Products by Sales
 
-Key Insights
+*Key Insights*
 - 2018 recorded the highest yearly sales.
 - Technology was the top-performing category.
 - West was the highest-performing region.
 - California recorded the highest sales.
 - Standard Class accounted for approximately 59.3% of total sales.
 
-Dashboard
+**Dashboard**
 See `TRAIN- Sales Dashboard..pdf` for the complete dashboard.
 
-Skills Demonstrated
+**Skills Demonstrated**
 - Data Analysis
 - Pivot Tables
 - Data Visualization
