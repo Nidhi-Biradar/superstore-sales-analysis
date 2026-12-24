@@ -1,12 +1,12 @@
-***Superstore Sales Analysis Dashboard***
+**Superstore Sales Analysis Dashboard**
 
 About the Project: 
 This project analyses a Superstore sales dataset containing 9,800 records to identify sales trends and business insights.
 
-***Tools Used***
+**Tools Used**
 - Google Sheets
 
-***Analysis Performed***
+**Analysis Performed**
 - Sales by Year
 - Sales by Category
 - Sales by Region
